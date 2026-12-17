@@ -5,18 +5,17 @@
 <h3><code>Fala, eu sou o Caio!</code></h3>
 
 <p>
-<code>Desenvolvedor full stack e apaixonado por UI/UX.</code><br>
-<code>Gosto de transformar design em código</code><br>
-<code>e de construir o produto inteiro, do pixel ao banco de dados.</code><br>
-<code>Agora estou criando meu portfólio do zero</code><br>
-<code>e aprendendo fazendo, um commit de cada vez.</code>
+<code>Desenvolvedor full stack e UI/UX.</code><br>
+<code>Construo aplicações web e mobile</code><br>
+<code>e gosto de cuidar do produto inteiro, do front ao banco de dados.</code><br>
+<code>Mais sobre meu trabalho no portfólio e no blog</code><br>
 </p>
 
 <br>
 
 <p>
 <code>TypeScript · JavaScript · React · Next.js · React Native</code><br>
-<code>Node.js · NestJS · Fastify · Prisma · PostgreSQL</code><br>
+<code>Node.js · NestJS · Fastify · Prisma · PostgreSQL (Neon)</code><br>
 <code>Firebase · Tailwind CSS · Zod · UI/UX</code>
 </p>
 
