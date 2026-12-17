@@ -23,11 +23,11 @@
 
 <p>
 <code>~</code>
-<a href="https://www.linkedin.com/in/SEU-USUARIO"><code>linkedin</code></a>
+<a href="https://www.linkedin.com/in/SEU-USUARIO" target="_blank"><code>linkedin</code></a>
 <code>·</code>
-<a href="https://caiofeitosa.com.br"><code>portfólio</code></a>
+<a href="https://caiofeitosa.com.br" target="_blank"><code>portfólio</code></a>
 <code>·</code>
-<a href="https://caiofeitosa.com.br/blog"><code>blog</code></a>
+<a href="https://caiofeitosa.com.br/blog" target="_blank"><code>blog</code></a>
 <code>~</code>
 </p>
 
